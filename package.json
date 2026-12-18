@@ -1,0 +1,1 @@
+{"name":"emergentx","version":"1.0.0","private":true,"scripts":{"test":"node --test engine.test.mjs","test:browser":"playwright test"},"devDependencies":{"@playwright/test":"1.51.1"}}
